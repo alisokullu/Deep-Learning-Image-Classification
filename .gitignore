@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Data & Output
+data/
+*.csv
+*.pth
+*.pt
+.ipynb_checkpoints/
